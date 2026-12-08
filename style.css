@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    background: #f5e6f0;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #c2185b;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 12px;
+    background: #c2185b;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}#chat {
+    margin: 25px auto;
+    max-width: 500px;
+    text-align: left;
+}
+
+#chat p {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 10px;
+    color: #c2185b;
+}
